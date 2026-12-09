@@ -1,20 +1,20 @@
 {
-  "name": "pyspark_huggingface",
-  "package": "pyspark-huggingface",
-  "version": "1.0.0",
-  "title": "مكتبة pyspark_huggingface — مكتبة pyspark_huggingface للغة APL للغة APL",
-  "description": "مكتبة pyspark_huggingface للغة APL. كلمات عربية للغة APL تلف حزمة pyspark_huggingface.",
-  "entry": "pyspark_huggingface_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyspark-huggingface"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyspark_huggingface"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyspark_huggingface"
+ "name": "pyspark_huggingface",
+ "package": "pyspark-huggingface",
+ "version": "1.0.0",
+ "title": "مكتبة pyspark_huggingface للغة APL",
+ "description": "مكتبة pyspark_huggingface للغة APL. كلمات عربية للغة APL تلف حزمة pyspark_huggingface.",
+ "entry": "pyspark_huggingface_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyspark-huggingface"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyspark_huggingface"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyspark_huggingface"
 }
