@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة pyspark_huggingface للغة APL
 
 مكتبة pyspark_huggingface للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pyspark_huggingface`.
